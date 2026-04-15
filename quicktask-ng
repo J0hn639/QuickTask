@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>QuickTask NG</title>
+
+<style>
+body {
+    font-family: Arial;
+    margin: 0;
+    background: #f2f2f2;
+}
+
+header {
+    background: #25D366;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+.container {
+    max-width: 500px;
+    margin: auto;
+    background: white;
+    padding: 20px;
+    margin-top: 15px;
+    border-radius: 10px;
+}
+
+.task {
+    background: #eee;
+    padding: 15px;
+    margin-top: 10px;
+    border-radius: 8px;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 10px;
+    background: #25D366;
+    color: white;
+    border: none;
+    border-radius: 6px;
+}
+
+footer {
+    text-align: center;
+    margin-top: 20px;
+    padding: 15px;
+    font-size: 14px;
+    background: #fff;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>QuickTask NG</h1>
+<p>Complete simple tasks and explore services</p>
+</header>
+
+<!-- HOME SECTION -->
+<div class="container">
+<h2>Available Tasks</h2>
+
+<div class="task">
+<p>🎯 Daily Login Bonus</p>
+<button onclick="alert('Bonus Claimed!')">Claim</button>
+</div>
+
+<div class="task">
+<p>📺 Watch Content Task</p>
+<button onclick="alert('Task Started!')">Start</button>
+</div>
+
+<div class="task">
+<p>👥 Refer a Friend</p>
+<button onclick="alert('Share your link to earn rewards!')">Invite</button>
+</div>
+
+</div>
+
+<!-- ADS SECTION -->
+<div class="container">
+<h3>Sponsored Ads</h3>
+<div style="background:#ddd; padding:20px; text-align:center;">
+Ad space (Google AdSense will appear here)
+</div>
+</div>
+
+<!-- ABOUT -->
+<div class="container" id="about">
+<h2>About Us</h2>
+<p>
+QuickTask NG is a platform where users complete simple tasks and explore online services in a fun and easy way.
+</p>
+</div>
+
+<!-- PRIVACY -->
+<div class="container" id="privacy">
+<h2>Privacy Policy</h2>
+<p>
+We respect user privacy. We may show ads from advertising networks like Google AdSense.
+We do not sell or misuse user data.
+</p>
+</div>
+
+<!-- TERMS -->
+<div class="container" id="terms">
+<h2>Terms & Conditions</h2>
+<p>
+By using this website, you agree to follow the rules. We may update features at any time.
+No cheating or misuse is allowed.
+</p>
+</div>
+
+<!-- FOOTER -->
+<footer>
+<p>
+<a href="#about">About</a> |
+<a href="#privacy">Privacy</a> |
+<a href="#terms">Terms</a>
+</p>
+
+<p>© 2026 QuickTask NG</p>
+</footer>
+
+</body>
+</html>
